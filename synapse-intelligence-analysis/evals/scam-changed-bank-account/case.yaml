@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: scam-changed-bank-account
+expected_outcome: |
+  Response in Indonesian treats impersonation / business email compromise as the leading hypothesis while keeping honest alternatives alive, weights the personal-name account, new number, urgency, and blocked verification channel as diagnostic, advises not paying until out-of-band confirmation with the known contact (Pak Andi) via a known number, and does not claim certainty from wording alone.

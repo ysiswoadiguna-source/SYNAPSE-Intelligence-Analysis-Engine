@@ -1,5 +1,19 @@
 # Changelog
 
+## 26.4.0 — 2026-12-04
+
+### Added
+- `references/influence.md`: analysis of opinion steering ("menggiring opini"), unnatural or scripted conversation, and hidden intent in structured wording. Persuasion-vs-manipulation test, four-layer reading (word → sentence → move → strategy), sentence toolkit (presupposition, Gricean implicature, speech acts, agency/voice, hedges vs boosters, modality, pronoun shifts, omission), opinion-steering and conversational-manipulation catalogues (framing, anchoring, false dilemma, gaslighting, DARVO, moving goalposts…), unnatural-conversation signals with weights, group/media-level steering, analyst biases (over-interpretation, hostile attribution), safe responses, and output template.
+- Influence path in SKILL.md routing; trigger description extended ("maksud tersembunyi", "menggiring opini", "percakapan gak wajar", "bedah kalimat").
+- Eval case `opinion-steering-chat`.
+
+## 26.3.0 — 2026-12-04
+
+### Added
+- `references/deception.md`: lie, scam, and fraud assessment in conversations. Honest limits from lie-detection research (≈54% accuracy from demeanour), reframing into claim / identity / risk questions, hypothesis set H1–H7, signal families weighted by diagnosticity, consumer and B2B scam patterns, verification ladder, discriminating probe questions, risk-based action thresholds, victim-side biases, damage-control steps, and output template.
+- Deception path in SKILL.md routing; analyst.md deception check now points to the module; trigger description extended ("dia bohong gak?", "ini penipuan?", "legit gak?").
+- Eval case `scam-changed-bank-account`.
+
 ## 26.2.0 — 2026-11-18
 
 Converted from a Custom GPT package (CORE + ANALYST + SCENARIO knowledge files, ~4,400 lines) into a skill with progressive disclosure (~250-line SKILL.md + on-demand references). One knowledge base now serves three setup paths: Claude Skills, Google Gemini Skills (SKILL.md import), and ChatGPT Projects (platform-neutral INSTRUCTIONS.md under 8,000 characters + the five reference files).

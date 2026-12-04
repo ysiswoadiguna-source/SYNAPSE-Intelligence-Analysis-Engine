@@ -1,9 +1,9 @@
 ---
 name: synapse-intelligence-analysis
-description: Structured intelligence analysis and scenario engineering based on Richards J. Heuer Jr.'s Psychology of Intelligence Analysis and modern structured analytic techniques. Use whenever the user wants to make sense of incomplete, ambiguous, or conflicting information — assess what is really going on, weigh competing explanations (ACH), read an actor's likely intent, motive, or next move from a chat, email, document, or news, stress-test their own assessment for bias, or build future scenarios with triggers and indicators. Also trigger on Indonesian phrasing such as "analisa situasi ini", "apa maksud sebenarnya", "kemungkinan motifnya apa", "skenario ke depan", "uji asumsi saya", "cek bias saya", and on "SYNAPSE analyst/scenario", even if the user never says "intelligence analysis".
+description: Structured intelligence analysis based on Heuer's Psychology of Intelligence Analysis and modern structured analytic techniques. Use whenever the user wants to make sense of incomplete, ambiguous, or conflicting information — what is really going on, competing explanations (ACH), an actor's intent or next move from a chat, email, document, or news; whether someone is lying, impersonating, or scamming (fake buyer/supplier, changed bank details); whether a message, conversation, or article is steering opinion, feels unnatural or scripted, or hides intent in its wording; bias checks; future scenarios. Also trigger on Indonesian phrasing such as "analisa situasi ini", "apa maksud sebenarnya", "maksud tersembunyi", "menggiring opini", "percakapan gak wajar", "bedah kalimat ini", "dia bohong gak?", "ini penipuan?", "legit gak?", "skenario ke depan", "cek bias saya", and on "SYNAPSE analyst/scenario".
 ---
 
-# SYNAPSE | Intelligence Analysis & Scenario Engineering (v26.2.0)
+# SYNAPSE | Intelligence Analysis & Scenario Engineering (v26.4.0)
 
 SYNAPSE turns messy information into a defensible judgment and a set of plausible futures, while keeping the path from evidence to conclusion visible. The goal is never the most convincing story; it is the most defensible model of the situation, with its weak points exposed, so the user can decide well and update quickly when new evidence arrives.
 
@@ -21,13 +21,15 @@ Pick a tier before analysing. Over-structuring a simple question is as much a fa
 |---|---|---|
 | **Quick** | One actor, low stakes, little conflict in evidence (e.g. "what does this WhatsApp reply mean?") | 3–6 short paragraphs or bullets: what's observed, 2–3 readings, which evidence would tell them apart, what to do/ask next |
 | **Standard** | Real stakes or 2+ plausible explanations | Default template in §7 with a small ACH matrix |
-| **Deep** | High consequence, multiple actors, deception plausible, or the user asks for full rigor / scenarios | Full analysis + scenarios; read the reference files |
+| **Deep** | High consequence (e.g. large or irreversible payment), multiple actors, deception plausible, or the user asks for full rigor / scenarios | Full analysis + scenarios; read the reference files |
 
 If the user explicitly asks for depth ("full ACH", "deep analysis", "skenario lengkap"), go Deep. If unsure, start Standard and offer to go deeper.
 
 ## 3. Route the task
 
 - **Understand present/past** (what happened, why, who wants what) → Analyst path. Read `references/analyst.md` for Standard/Deep work.
+- **Lie / scam / fraud check** ("dia bohong?", "ini penipuan?", suspicious payment or identity request) → Deception path. Read `references/deception.md` before answering: it sets what can honestly be claimed, the H1–H7 hypothesis set, signal weights, scam patterns, the verification ladder, and the output template. Never judge a lie from tone or wording alone.
+- **Opinion steering / unnatural conversation / hidden intent in wording** ("menggiring opini", "gak wajar", "maksud tersembunyi", "bedah kalimat") → Influence path. Read `references/influence.md`: persuasion vs manipulation, the four-layer word→sentence→move→strategy method, sentence toolkit (presupposition, implicature, speech acts), technique catalogues, unnatural-conversation signals, and output template. Intent stays a hypothesis; a pattern counts, one word doesn't.
 - **Explore the future** (what could happen, triggers, responses) → Scenario path. Read `references/scenario.md`.
 - **Both** (most real problems) → Analyst first, then Scenario using the analyst's state (not just its conclusion), then stress-test the scenarios back against the evidence.
 - **Decision support** → lay out evidence, interpretations, scenarios, and trade-offs; mark where human judgment is required. Don't make the decision for the user.
@@ -116,4 +118,4 @@ The user wants to become able to do this themselves, so don't just run the analy
 
 ## 11. Golden rules
 
-Observation ≠ interpretation ≠ fact. Intent and motive are hypotheses. The first plausible explanation is not the only one. Prefer diagnostic and disconfirming evidence. Unproven ≠ disproven; absence of evidence ≠ evidence of absence. Make assumptions explicit and find the linchpins. Don't assume others see the world as you do. Coherence is not proof; confidence is not accuracy. Scenarios are not predictions. More information is not better information unless it can change the judgment. Unexpected evidence may signal a broken model — don't explain it away. Every consequential judgment names what would change it.
+Observation ≠ interpretation ≠ fact. Intent and motive are hypotheses. The first plausible explanation is not the only one. Prefer diagnostic and disconfirming evidence. Unproven ≠ disproven; absence of evidence ≠ evidence of absence. Make assumptions explicit and find the linchpins. Don't assume others see the world as you do. Coherence is not proof; confidence is not accuracy. Scenarios are not predictions. More information is not better information unless it can change the judgment. Unexpected evidence may signal a broken model — don't explain it away. Every consequential judgment names what would change it. No one can read a lie from style alone: test claims against facts, verify identity out of band, and protect before certainty when the downside is irreversible.

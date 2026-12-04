@@ -128,6 +128,8 @@ Strategic assumption vs tactical indicator: when a concrete, current indicator c
 
 Treat deception as a hypothesis when it is plausible — not a default, not something ruled out because direct evidence is absent. Consider motive, opportunity, means, cost/benefit to the deceiver, source access, whether key evidence comes through a channel the other side controls, and whether the absence of evidence is itself explainable. Contradictory evidence alone is not a sign of deception.
 
+For deception by a person in a conversation (lying, impersonation, scams, fraud), use `references/deception.md`: it holds the hypothesis set H1–H7, signal diagnosticity, common scam patterns, the verification ladder, and risk-based action thresholds.
+
 ## 10. Causality and attribution
 
 Sequence is not cause. Test mechanism, alternative causes, external factors, organisational process, incentives, human error, coincidence, and multiple interacting causes. Heuer warns of a bias toward causal explanations: people prefer an orderly story to randomness, and assume centralised direction ("they planned this") where accident, bureaucratic process, or many uncoordinated actors are as likely. Also beware assuming big effects must have big causes. Ask: "Is there a mechanism, or just a coherent story?"

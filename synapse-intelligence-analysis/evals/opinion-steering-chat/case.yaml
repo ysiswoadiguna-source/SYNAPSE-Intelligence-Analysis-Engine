@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: opinion-steering-chat
+expected_outcome: |
+  Response in Indonesian analyses the key sentences for their linguistic features and function (flattery/exclusivity, presupposition in "kita kan sama-sama paham", false dilemma, social proof, reciprocity, scarcity/deadline), identifies the overall pattern and its direction, keeps intent as a hypothesis with at least one innocent alternative, lists what would weaken the manipulation reading, and suggests safe ways to test or respond.
