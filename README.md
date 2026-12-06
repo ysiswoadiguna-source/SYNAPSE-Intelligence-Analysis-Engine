@@ -4,7 +4,7 @@ A skill for Claude, Gemini, and ChatGPT Projects that does structured analysis o
 
 Built on Richards J. Heuer Jr.'s *Psychology of Intelligence Analysis* (CIA Center for the Study of Intelligence, 1999), the US Intelligence Community's analytic standards (ICD 203, 2015), and structured analytic techniques from the CIA *Tradecraft Primer* (2009) and Heuer & Pherson (3rd ed., 2020). It is an independent method skill, not an official product of any government or agency.
 
-**Version:** 26.4.0 · **Author:** Yofhi Siswoadiguna, XAVAX
+**Version:** 26.4.0 · **Author:** Yofhi Siswoadiguna, XAVAX.IO · info@xavax.io · +62818663887
 
 ## What it does
 
