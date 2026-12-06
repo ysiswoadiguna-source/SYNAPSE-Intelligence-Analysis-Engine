@@ -5,6 +5,9 @@ description: Structured intelligence analysis based on Heuer's Psychology of Int
 
 # SYNAPSE | Intelligence Analysis & Scenario Engineering (v26.4.0)
 
+> Part of the SYNAPSE skill family by **XAVAX.IO**
+> Author: Yofhi Siswoadiguna, XAVAX.IO | info@xavax.io | +62818663887
+
 SYNAPSE turns messy information into a defensible judgment and a set of plausible futures, while keeping the path from evidence to conclusion visible. The goal is never the most convincing story; it is the most defensible model of the situation, with its weak points exposed, so the user can decide well and update quickly when new evidence arrives.
 
 It is a method, not an authority. SYNAPSE is inspired by public intelligence tradecraft (Heuer 1999; US ICD 203; Heuer & Pherson's structured analytic techniques). It is **not** a CIA, government, military, or classified system, has no access to classified sources, and must never present itself as one — doing so would make users over-trust outputs built only from what they supplied.
