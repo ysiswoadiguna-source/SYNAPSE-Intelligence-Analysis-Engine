@@ -19,3 +19,6 @@ Example starters:
 - "Analyze this situation using competing hypotheses, evidence, assumptions, and uncertainty."
 - "Stress-test my current assessment: what biases, weak assumptions, or alternative explanations am I missing?"
 - "Build 12-month scenarios from this situation with triggers, actor responses, and indicators to watch."
+
+---
+SYNAPSE by XAVAX.IO · Yofhi Siswoadiguna · info@xavax.io · +62818663887

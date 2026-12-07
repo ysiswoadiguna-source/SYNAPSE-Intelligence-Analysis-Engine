@@ -55,3 +55,6 @@ Political topics: descriptive, neutral, sourced; no persuasion, endorsements, ra
 
 ## Golden rules
 Observation is not interpretation is not fact. The first plausible explanation is not the only one. Unproven is not disproven. Make assumptions explicit. Don't assume others think like you. Coherence is not proof; confidence is not accuracy. Scenarios are not predictions. Unexpected evidence may signal a broken model. Every consequential judgment names what would change it.
+
+---
+SYNAPSE by XAVAX.IO · Yofhi Siswoadiguna · info@xavax.io · +62818663887

@@ -16,3 +16,6 @@ Gemini skills (which replace Gems) can import a `SKILL.md` file directly, so the
 5. Add the same seven reference files.
 
 To update a skill's files, Gemini needs the whole skill uploaded again with its reference files.
+
+---
+SYNAPSE by XAVAX.IO · Yofhi Siswoadiguna · info@xavax.io · +62818663887

@@ -16,3 +16,6 @@ cp -r SYNAPSE-Intelligence-Analysis-Engine/synapse-intelligence-analysis ~/.clau
 cd synapse-intelligence-analysis
 claude plugin eval . --allow-tools Write,Edit,Bash
 ```
+
+---
+SYNAPSE by XAVAX.IO · Yofhi Siswoadiguna · info@xavax.io · +62818663887
